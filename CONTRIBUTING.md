@@ -51,7 +51,9 @@ Known layouts live in `templates/known/*.json`. They store **header tokens and p
 
 `row_strategy` is one of `grid`, `anchor_date`, or `positional`. See the existing `bohai_detail_v1` (grid) and `online_statement_v1` (anchor_date) files. Those IDs describe **layout families**, not a customer's account.
 
-4. Rebuild the pack manifest (checksums must match the JSON files):
+4. Save template JSON as UTF-8 with LF line endings on every platform. The
+   manifest checks the exact file bytes, so use LF even on Windows before
+   rebuilding the manifest:
 
 ```bash
 export PYTHONPATH=src

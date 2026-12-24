@@ -1,8 +1,9 @@
 {
   "files": {
-    "bohai_detail_v1.json": "03489906286c0f6ff12bca29d1fcc4f4ea650d34a8b9b9906c44297d6fd8ed4d",
-    "online_statement_v1.json": "f5a36b430291e9bf5071fa327eba4c9b86a053c1cddb9f735c6dcb110c4dcdec"
+    "bohai_detail_v1.json": "5a880cd0f722dc2cccd3aa19ad0e65b5b84bd615456d572894b8c9f5470c7afb",
+    "ccb_detail_v1.json": "d708050b83bda48cedfbc9c08caac726cdb2f6b4c46346a316e5428cbd6f42fb",
+    "online_statement_v1.json": "48b02705351a186d526e5caaef7c7266a8cb499002f47380e4ddc6d1e111afc5"
   },
-  "fingerprint": "12a1ec432fa30922114b44aa1247bf8c318d51bb0f59068f815661718b5f6e58",
+  "fingerprint": "6dd423bf8fbddcd737c6b78204c077f0a8e365ac17ebb5a930f317970f7a74fe",
   "format_version": 1
 }
